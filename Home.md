@@ -1,3 +1,6 @@
+Visit our long running and now slightly more active IRC channel!  #chaosforge on irc.quakenet.org
+
+
 A quick way to compile:
 * Grab DoomRL and FPCValkyrie.  Both are here on GitHub and owned by ChaosForge.  Place their root directories side by side.
 * Grab a copy of DoomRL.  You'll want the sounds and music from it and those aren't on GitHub.
