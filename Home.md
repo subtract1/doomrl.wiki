@@ -1,0 +1,10 @@
+A quick way to compile:
+* Grab DoomRL and FPCValkyrie.  Both are here on GitHub and owned by ChaosForge.  Place their root directories side by side.
+* Grab a copy of DoomRL.  You'll want the sounds and music from it and those aren't on GitHub.
+* Get FreePascal and Lazarus.  Linux users should have them in package form that should also handle all the various dependencies.
+* Fire up Lazarus.  It'll look for things it needs; if it can't find something grab that package.  Curse th Lazarus multi-window interface.
+* Open up the DoomRL project.  That'd be doomrl/src/doomrl.lpi.  You might be interested in makewad too but most modders prefer to leave everything uncompiled.
+* Compile.  Hopefully it'll work.  There's a couple of nice debug flags that you might want to toggle too such as the one that highlights cells you can see that opponents can't see you from >).
+
+
+This branch is going to contain modules.  Those aren't going on the original branch at this time because they contain sounds and graphics that, in typical Doom modding fashion, are ripped from wherever.
