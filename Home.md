@@ -7,10 +7,10 @@ A quick way to compile:
 * Compile.  Hopefully it'll work.  There's a couple of nice debug flags that you might want to toggle too such as the one that highlights cells you can see that opponents can't see you from >).
 
 Successes:
-
+* Windows 7 z64 w lazarus-1.6.2-fpc-3.0.0-win64 bundle (error on vnode line 1181: changed typed template declaration of TNode to just T to bypass)
 
 Failures:
-* Linux Mint 18.0 x64 w fpc-3.0.0 (Valkyrie compile failure: Internal error 2012090607 (compiler bug))
+* Linux Mint 18.0 x64 w fpc-3.0.0 @ Lazarus 1.6 (Valkyrie compile failure: Internal error 2012090607 (compiler bug))
 
 
 
